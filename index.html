@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ME Cuts — Short-Form Video Editor</title>
+  <meta name="description" content="Independent short-form video editor. Sharp pacing, custom Motion graphics, and clean sound design in 9:16 vertical format." />
+  <link rel="icon" type="image/jpeg" href="assets/img/favicon.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Fixed Minimal Header -->
+  <header class="site-header" data-header-theme="light">
+    <div class="site-header__inner">
+      <nav class="site-header__nav" aria-label="Primary">
+        <a href="index.html" class="pill pill--surface flip-btn" aria-current="page">
+          <span class="flip-btn__track">
+            <span class="flip-btn__face flip-btn__face--front">Overview</span>
+            <span class="flip-btn__face flip-btn__face--alt" aria-hidden="true">Overview</span>
+          </span>
+        </a>
+        <a href="work.html" class="pill pill--ghost flip-btn">
+          <span class="flip-btn__track">
+            <span class="flip-btn__face flip-btn__face--front">Work</span>
+            <span class="flip-btn__face flip-btn__face--alt" aria-hidden="true">Work</span>
+          </span>
+        </a>
+        <button type="button" class="pill pill--ghost flip-btn" data-open-connect>
+          <span class="flip-btn__track">
+            <span class="flip-btn__face flip-btn__face--front">Connect</span>
+            <span class="flip-btn__face flip-btn__face--alt" aria-hidden="true">Connect</span>
+          </span>
+        </button>
+      </nav>
+
+      <a href="index.html" class="site-header__id">
+        <img src="assets/img/logo.jpg" alt="ME Cuts" class="brand-mark brand-mark--nav" />
+        <span>ME Cuts &middot; Short-Form Video Editor</span>
+      </a>
+
+      <div class="site-header__cta">
+        <button type="button" class="status-chip" data-open-connect>
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-chip__label">Free 15s Cut</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__stage">
+        <h1 class="t-h1 hero__title">Vertical Edits Built to Hold Attention</h1>
+
+        <!-- ME Cuts Brand Mark -->
+        <img src="assets/img/logo.jpg" alt="ME Cuts logo" class="brand-mark brand-mark--hero" />
+
+        <p class="hero__byline">ME Cuts · Final Cut Pro · Motion · Pixelmator Pro</p>
+      </div>
+
+      <div class="hero__anchors">
+        <p class="hero__anchor-left">
+          For brands &amp; creators who care about every frame, transition, and sound cue.
+        </p>
+        <div class="hero__anchor-right">
+          <span>9:16 VERTICAL · 24–48H TURNAROUND · REMOTE WORLDWIDE</span>
+        </div>
+      </div>
+
+      <!-- Featured Vertical Work Stack -->
+      <div class="container featured-work">
+        <!-- Project 01: Vale do Lobo -->
+        <article class="grid-12 featured-row is-active" data-featured-row>
+          <div class="featured-row__meta-left">
+            <span class="featured-row__sub">01 / REAL ESTATE · 00:27 · 30FPS</span>
+            <h2 class="t-h2">Vale do Lobo</h2>
+            <p class="t-p2 u-muted">Architectural blueprint-to-real wipe, live minimap overlay &amp; tracked Motion callouts.</p>
+          </div>
+
+          <div class="featured-row__frame">
+            <div class="reel-mat">
+              <div class="reel-mat__media">
+                <video
+                  src="assets/video/vale-do-lobo-full.mp4"
+                  poster="assets/img/vale-do-lobo-poster.jpg"
+                  muted
+                  playsinline
+                  loop
+                  preload="metadata"
+                  data-autoplay-video>
+                </video>
+                <div class="reel-hud-top">
+                  <span class="reel-badge">01 · 9:16</span>
+                  <span class="reel-badge">00:27</span>
+                </div>
+                <button type="button" class="sound-btn" data-sound-toggle aria-pressed="false">SOUND: OFF</button>
+              </div>
+              <div class="reel-progress" aria-hidden="true">
+                <div class="reel-progress__fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-row__meta-right">
+            <span class="featured-row__sub">FCP · MOTION · PIXELMATOR PRO</span>
+            <a href="work/vale-do-lobo.html" class="featured-row__cta flip-btn">
+              <span class="arrow-accent" aria-hidden="true">&rarr;</span>
+              <span class="flip-btn__track">
+                <span class="flip-btn__face flip-btn__face--front">View Breakdown</span>
+                <span class="flip-btn__face flip-btn__face--alt" aria-hidden="true">View Breakdown</span>
+              </span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 02: Padova -->
+        <article class="grid-12 featured-row" data-featured-row>
+          <div class="featured-row__meta-left">
+            <span class="featured-row__sub">02 / TRAVEL · 00:30 · 30FPS</span>
+            <h2 class="t-h2">Padova</h2>
+            <p class="t-p2 u-muted">Sound-first opening, L-cut audio bridges, depth-masked city title &amp; GPS stamp.</p>
+          </div>
+
+          <div class="featured-row__frame">
+            <div class="reel-mat">
+              <div class="reel-mat__media">
+                <video
+                  src="assets/video/padova-full.mp4"
+                  poster="assets/img/padova-poster.jpg"
+                  muted
+                  playsinline
+                  loop
+                  preload="metadata"
+                  data-autoplay-video>
+                </video>
+                <div class="reel-hud-top">
+                  <span class="reel-badge">02 · 9:16</span>
+                  <span class="reel-badge">00:30</span>
+                </div>
+                <button type="button" class="sound-btn" data-sound-toggle aria-pressed="false">SOUND: OFF</button>
+              </div>
+              <div class="reel-progress" aria-hidden="true">
+                <div class="reel-progress__fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-row__meta-right">
+            <span class="featured-row__sub">SOUND-FIRST · L-CUTS · MOTION</span>
+            <a href="work/padova.html" class="featured-row__cta flip-btn">
+              <span class="arrow-accent" aria-hidden="true">&rarr;</span>
+              <span class="flip-btn__track">
+                <span class="flip-btn__face flip-btn__face--front">View Breakdown</span>
+                <span class="flip-btn__face flip-btn__face--alt" aria-hidden="true">View Breakdown</span>
+              </span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Dark-Mode Craft Section -->
+    <div data-dark-section>
+      <section class="craft">
+        <div class="craft__header">
+          <h2 class="t-h2 craft__headline">
+            Every cut balances
+            <button type="button" class="craft__trigger is-active" data-craft-trigger="1">hook</button>,
+            <button type="button" class="craft__trigger" data-craft-trigger="2">motion</button>,
+            and
+            <button type="button" class="craft__trigger" data-craft-trigger="3">sound</button>.
+          </h2>
+
+          <div class="craft__pips" aria-label="Editing discipline selector">
+            <button type="button" class="craft__pip is-active" data-craft-pip="1">01</button>
+            <button type="button" class="craft__pip" data-craft-pip="2">02</button>
+            <button type="button" class="craft__pip" data-craft-pip="3">03</button>
+          </div>
+        </div>
+
+        <div class="craft__deck">
+          <!-- Card 01 -->
+          <button type="button" class="craft-card is-active" data-craft-card="1">
+            <div class="craft-card__corner">
+              <span>01</span>
+              <span class="craft-card__suit">&#9670;</span>
+            </div>
+            <div class="craft-card__body">
+              <svg class="craft-card__mark craft-card__mark--accent" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <rect x="6" y="10" width="36" height="28" stroke="currentColor" stroke-width="2.2" />
+                <line x1="24" y1="4" x2="24" y2="44" stroke="currentColor" stroke-width="2.2" />
+                <circle cx="24" cy="10" r="3" fill="currentColor" />
+              </svg>
+              <h3 class="craft-card__title">Hook &amp; Pacing</h3>
+              <p class="craft-card__desc">
+                Pulling the sharpest narrative moments from raw footage so the first two seconds earn the watch.
+              </p>
+            </div>
+            <div class="craft-card__corner craft-card__corner--bottom">
+              <span>01</span>
+              <span class="craft-card__suit">&#9670;</span>
+            </div>
+          </button>
+
+          <!-- Card 02 -->
+          <button type="button" class="craft-card" data-craft-card="2">
+            <div class="craft-card__corner">
+              <span>02</span>
+              <span class="craft-card__suit">&#9632;</span>
+            </div>
+            <div class="craft-card__body">
+              <svg class="craft-card__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <rect x="14" y="6" width="20" height="36" rx="2" stroke="currentColor" stroke-width="2.2" />
+                <line x1="8" y1="16" x2="14" y2="16" stroke="currentColor" stroke-width="2.2" />
+                <line x1="34" y1="32" x2="40" y2="32" stroke="currentColor" stroke-width="2.2" />
+              </svg>
+              <h3 class="craft-card__title">Motion &amp; Framing</h3>
+              <p class="craft-card__desc">
+                Custom Apple Motion callouts, Pixelmator cutouts, and native 9:16 composition built per niche.
+              </p>
+            </div>
+            <div class="craft-card__corner craft-card__corner--bottom">
+              <span>02</span>
+              <span class="craft-card__suit">&#9632;</span>
+            </div>
+          </button>
+
+          <!-- Card 03 -->
+          <button type="button" class="craft-card" data-craft-card="3">
+            <div class="craft-card__corner">
+              <span>03</span>
+              <span class="craft-card__suit">&#9650;</span>
+            </div>
+            <div class="craft-card__body">
+              <svg class="craft-card__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <line x1="8" y1="24" x2="8" y2="24" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                <line x1="16" y1="16" x2="16" y2="32" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+                <line x1="24" y1="9" x2="24" y2="39" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+                <line x1="32" y1="18" x2="32" y2="30" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+                <line x1="40" y1="21" x2="40" y2="27" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+              </svg>
+              <h3 class="craft-card__title">Sound &amp; Grade</h3>
+              <p class="craft-card__desc">
+                Layered foley, L-cut audio bridges, and clean editorial color matching inside Final Cut Pro.
+              </p>
+            </div>
+            <div class="craft-card__corner craft-card__corner--bottom">
+              <span>03</span>
+              <span class="craft-card__suit">&#9650;</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="craft__closing">
+          <div class="craft__badge-row">
+            <span>FCP</span>
+            <span>MOTION</span>
+            <span>PIXELMATOR PRO</span>
+            <span>9:16</span>
+          </div>
+          <p class="craft__note">
+            When every feed looks identical, pacing and small details make the difference.
+          </p>
+        </div>
+      </section>
+
+      <!-- Next-Page Portal -->
+      <section class="next-portal">
+        <div class="container">
+          <a href="work.html" class="next-portal__link">
+            <h2 class="t-display next-portal__headline">
+              Explore the
+              <span class="next-portal__inline-tag">storyboard</span>
+              details of my
+              <span class="next-portal__inline-tag">9:16</span>
+              Work <span class="arrow-accent" aria-hidden="true">&rarr;</span>
+            </h2>
+
+            <div class="next-portal__fan" aria-hidden="true">
+              <div class="fan-card fan-card--left">
+                <img src="assets/img/vale-do-lobo-poster.jpg" alt="" loading="lazy" />
+              </div>
+              <div class="fan-card fan-card--right">
+                <img src="assets/img/padova-poster.jpg" alt="" loading="lazy" />
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="container">
+          <div class="grid-12 footer-grid">
+            <div class="footer-col--left">
+              <span class="footer-label">Sitemap</span>
+              <div class="footer-links">
+                <a href="index.html">Overview</a>
+                <a href="work.html">Work</a>
+                <button type="button" data-open-connect>Connect</button>
+              </div>
+            </div>
+
+            <div class="footer-col--mid">
+              <span class="footer-label">Channels</span>
+              <div class="footer-links">
+                <a href="https://x.com/me_cuts0" target="_blank" rel="noopener noreferrer">X (@me_cuts0)</a>
+                <a href="mailto:mecuts.work@gmail.com?subject=Free%2015s%20Sample%20Edit">mecuts.work@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="footer-col--right">
+              <span class="footer-label">Action</span>
+              <div class="footer-links">
+                <button type="button" data-open-connect>Send a raw clip (Free 15s) &rarr;</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <div class="footer-brand">
+              <img src="assets/img/logo.jpg" alt="ME Cuts" class="brand-mark brand-mark--footer" />
+              <span class="t-mono u-muted">&copy;2026 &middot; ME Cuts &middot; Short-Form Video Editing &middot; Final Cut Pro</span>
+            </div>
+            <button type="button" class="t-mono u-muted" data-back-top>Back to top &uarr;</button>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Slide-Over Connect Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="connect-drawer" id="connectDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer-top">
+      <div class="drawer-top__brand">
+        <img src="assets/img/logo.jpg" alt="ME Cuts" class="brand-mark brand-mark--drawer" />
+        <div>
+          <span class="t-mono u-muted">ME CUTS · CONNECT</span>
+          <h2 class="t-h3" id="drawerTitle">Start with a test cut</h2>
+        </div>
+      </div>
+      <button type="button" class="pill pill--surface" data-close-connect>Close &times;</button>
+    </div>
+
+    <!-- Packages / Scope -->
+    <div class="drawer-section">
+      <span class="drawer-section__label">Workflow &amp; Packages</span>
+      <div class="package-list">
+        <div class="package-card package-card--featured">
+          <div class="package-card__top">
+            <strong class="package-card__title">Free 15s Sample Edit</strong>
+            <span class="package-card__meta">FREE · 24H</span>
+          </div>
+          <p class="package-card__desc">
+            Send a raw clip and see how I handle pacing, framing, and sound design firsthand before committing.
+          </p>
+          <a href="mailto:mecuts.work@gmail.com?subject=Free%2015s%20Sample%20Edit" class="package-card__cta">
+            Send a raw clip &rarr;
+          </a>
+        </div>
+
+        <div class="package-card">
+          <div class="package-card__top">
+            <strong class="package-card__title">Single 9:16 Edit</strong>
+            <span class="package-card__meta">24–48H DELIVERY</span>
+          </div>
+          <p class="package-card__desc">
+            Full vertical cut for Reels, Shorts, or TikTok with custom Motion graphics, sound mix, and grade.
+          </p>
+        </div>
+
+        <div class="package-card">
+          <div class="package-card__top">
+            <strong class="package-card__title">Monthly Retainer</strong>
+            <span class="package-card__meta">WEEKLY BATCHES</span>
+          </div>
+          <p class="package-card__desc">
+            Consistent short-form output tailored to your channel or brand across real estate, travel, and creator niches.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Direct Contact & Live Clock -->
+    <div class="drawer-section">
+      <span class="drawer-section__label">Direct Contact</span>
+      <div class="contact-box">
+        <a href="mailto:mecuts.work@gmail.com?subject=Free%2015s%20Sample%20Edit" class="contact-box__val">
+          mecuts.work@gmail.com
+        </a>
+        <button type="button" class="ctrl-btn" id="copyEmailBtn">Copy</button>
+      </div>
+
+      <div class="contact-box">
+        <span class="t-mono u-muted">X (Twitter)</span>
+        <a href="https://x.com/me_cuts0" target="_blank" rel="noopener noreferrer" class="contact-box__val">
+          @me_cuts0 &rarr;
+        </a>
+      </div>
+
+      <div class="clock-row">
+        <div class="clock-meta">
+          <svg class="analog-clock" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="18" fill="none" stroke="rgba(10,10,10,0.22)" stroke-width="1.5" />
+            <line id="clockHour" x1="20" y1="20" x2="20" y2="10" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round" />
+            <line id="clockMinute" x1="20" y1="20" x2="20" y2="7" stroke="#0A0A0A" stroke-width="1.5" stroke-linecap="round" />
+            <line id="clockSecond" x1="20" y1="23" x2="20" y2="5" stroke="#E04A2B" stroke-width="1.2" stroke-linecap="round" />
+            <circle cx="20" cy="20" r="1.8" fill="#E04A2B" />
+          </svg>
+          <div>
+            <div class="t-p2">Istanbul, TR</div>
+            <div class="t-mono u-muted">Remote Worldwide</div>
+          </div>
+        </div>
+        <span class="t-mono" id="digitalClock">--:--:-- TRT</span>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="drawer-section">
+      <span class="drawer-section__label">Answers</span>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span class="faq-num">01</span>
+            <span class="faq-q">How do I send raw footage?</span>
+            <span class="faq-pill">Open</span>
+          </button>
+          <div class="faq-answer">
+            Share a Google Drive, Frame.io, or Dropbox link via email or X DM. No bloated briefs or long kickoff calls required.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span class="faq-num">02</span>
+            <span class="faq-q">How fast is turnaround &amp; revisions?</span>
+            <span class="faq-pill">Open</span>
+          </button>
+          <div class="faq-answer">
+            First drafts land within 24–48 hours in crisp 1080&times;1920 H.264, ready for Reels, Shorts, and TikTok — with fast tweaks included.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span class="faq-num">03</span>
+            <span class="faq-q">Do you handle sound, captions &amp; Motion?</span>
+            <span class="faq-pill">Open</span>
+          </button>
+          <div class="faq-answer">
+            Yes. Every edit is built natively in Final Cut Pro with custom Apple Motion callouts, Pixelmator Pro cutouts, color matching, and layered SFX.
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
